@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 This project contains **manual and functional testing** performed on the Singer web application.  
-The testing was carried out as part of **interview preparation for Xiteb Technology Company** to demonstrate skills in **Software Quality Assurance (SQA)**.
+this project  demonstrate skills in **Software Quality Assurance (SQA)**.
 
 ---
 
